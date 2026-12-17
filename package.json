@@ -19,6 +19,8 @@
     "source-index:build": "node scripts/build-source-index-poc.mjs",
     "source-index:evaluate": "node scripts/evaluate-source-index-retrieval.mjs",
     "source-index:validate": "node scripts/validate-source-index-poc.mjs",
+    "source-index:citations:validate": "node scripts/validate-source-index-citations.mjs",
+    "source-index:citations:test": "node scripts/test-source-index-citation-validation.mjs",
     "benchmark:natural-question:v1": "node scripts/run-natural-question-benchmark-v1.mjs",
     "benchmark:natural-question:v1:validate": "node scripts/validate-natural-question-benchmark-v1.mjs",
     "benchmark:natural-question:gold:v1:build": "node scripts/build-natural-question-gold-v1.mjs",
